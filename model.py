@@ -3,7 +3,10 @@ import torch
 import torch.nn as nn
 from typing import Tuple
 
-from .layers import PositionalEncoding, EncoderBlock, DecoderBlock
+try:
+    from .layer import PositionalEncoding, EncoderBlock, DecoderBlock
+except ImportError:  # Support running model.py/train.py directly from a checkout.
+    from layer import PositionalEncoding, EncoderBlock, DecoderBlock
 
 class Transformer(nn.Module):
     """

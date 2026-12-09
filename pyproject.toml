@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-transformer-pytorch"
+version = "1.0.1"
+description = "A readable PyTorch implementation of the original encoder-decoder Transformer."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+py-modules = ["model", "layer"]
+packages = ["nano_transformer"]
